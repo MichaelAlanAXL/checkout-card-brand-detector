@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detector de Bandeira de Cartão</title>
+    <link rel="stylesheet" href="style.css">    
+</head>
+<body>
+    <div class="checkout">
+        <h2>Selecione a forma de pagamento</h2>
+
+        <div class="payment-type">
+            <label>
+                <input type="radio" name="payment" checked />
+                Crédito
+            </label>
+            <label>
+                <input type="radio" name="payment" />
+                Débito
+            </label>
+        </div>
+
+        <div class="card-input">
+            <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19"/>
+            <img id="cardBrand" src="assets/brands/default.png" alt="Bandeira"/>
+            <div class="examples">
+                <p><strong>Exemplos para teste:</strong></p>
+                <ul>
+                    <li>Visa: <code>4111 1111 1111 1111</code></li>
+                    <li>Mastercard: <code>5500 0000 0000 0004</code></li>
+                    <li>American Express: <code>3400 0000 0000 009</code></li>
+                    <li>Elo: <code>6362 0350 0000 000</code></li>
+                    <li>Hipercard: <code>6062 8280 1020 333</code></li>
+                </ul>
+
+            </div>
+        </div>
+
+        <p id="message"></p>
+
+        <small>
+            Projeto educacional. Nunca insira dados reais de cartão.
+        </small>
+    </div>
+
+    <script src="cardBrands.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

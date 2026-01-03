@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.checkout {
+  background: white;
+  padding: 42px 104px;
+  width: 350px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
+
+.payment-type {
+  margin-bottom: 15px;
+}
+
+.card-input {
+  position: relative;
+}
+
+.card-input input {
+  width: 100%;
+  padding: 10px;
+  padding-right: 50px;
+  font-size: 16px;
+}
+
+.card-input img {
+  position: absolute;
+  right: 12px;
+  top: 12%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 24px;
+  max-width: 36px;
+  max-height: 24px;
+  object-fit: contain;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+#message {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.warning {
+  display: block;
+  margin-top: 15px;
+  color: #777;
+}
+
+.examples {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.examples code {
+  background: #f1f1f1;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
